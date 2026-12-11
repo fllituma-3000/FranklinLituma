@@ -1,0 +1,215 @@
+/* api.css · Página de documentación de la API Tienda Tech */
+.enlace-lab {
+  margin-left: auto;
+  padding: 8px 14px;
+  background-color: #e2e8f0;
+  color: #1e293b;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.enlace-lab:hover {
+  background-color: #cbd5e1;
+}
+
+.doc-api {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.intro p {
+  line-height: 1.5;
+}
+
+.ayuda {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.bases {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 14px;
+  margin: 12px 0;
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.bases dt {
+  font-weight: bold;
+}
+
+.bases dd {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.bases code,
+.ruta,
+.ep-detalles code {
+  font-family: "Courier New", monospace;
+}
+
+.filtros-api {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.filtro {
+  padding: 8px 14px;
+  border: 2px solid #232838;
+  border-radius: 99px;
+  background: #fff;
+  color: #232838;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.filtro.activo {
+  background: #232838;
+  color: #fff;
+}
+
+.lista-endpoints {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tarjeta-endpoint {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.ep-cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.metodo {
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 0.8rem;
+  color: #fff;
+}
+
+.metodo-GET { background-color: #22a06b; }
+.metodo-POST { background-color: #2563eb; }
+.metodo-PATCH { background-color: #d97706; }
+.metodo-DELETE { background-color: #e4572e; }
+
+.ruta {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.operacion {
+  margin-left: auto;
+  font-size: 0.8rem;
+  background: #f1f5f9;
+  color: #475569;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.ep-descripcion {
+  margin: 6px 0 10px;
+  color: #374151;
+}
+
+.ep-detalles {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.ep-detalles code {
+  background: #f1f5f9;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #0f172a;
+}
+
+.btn-probar {
+  padding: 8px 14px;
+  background-color: #232838;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-probar:hover {
+  background-color: #374151;
+}
+
+.btn-probar:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.resultado:empty {
+  display: none;
+}
+
+.resultado {
+  margin-top: 10px;
+  max-height: 240px;
+  overflow: auto;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+}
+
+.resultado.bien {
+  border-left: 5px solid #22a06b;
+}
+
+.resultado.mal {
+  border-left: 5px solid #f0b429;
+}
+
+.estado-http {
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-family: "Courier New", monospace;
+}
+
+.estado-ok { color: #4ade80; }
+.estado-error { color: #f87171; }
+.estado-naranja { color: #f0b429; }
+
+.resultado pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+@media (max-width: 600px) {
+  .bases { grid-template-columns: 1fr; }
+  .bases dd { margin-bottom: 8px; }
+  .operacion { margin-left: 0; width: 100%; }
+}

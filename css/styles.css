@@ -147,3 +147,19 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 
 .vacio { color: #64748b; text-align: center; padding: 14px; border: 1px dashed #cbd5e1; border-radius: 10px; margin: 0 0 12px; background: #fff; }
 .mensaje { margin: 12px 0 0; padding: 12px; border-radius: 10px; background: #dcfce7; color: #166534; font-weight: bold; text-align: center; }
+.enlace-api {
+  margin-left: auto;
+  margin-right: 1rem;
+  padding: 0.45rem 0.9rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.enlace-api:hover {
+  background-color: #1d4ed8;
+}
