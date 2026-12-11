@@ -16,4 +16,4 @@ export const dom = {
   dropdownLista: document.getElementById('dropdownLista'),
   dropdownVacio: document.getElementById('dropdownVacio'),
   dropdownResumen: document.getElementById('dropdownResumen')
-};
+};  
